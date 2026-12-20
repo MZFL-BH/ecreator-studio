@@ -55,7 +55,8 @@ description: >-
 运行 `transcribe.py <URL 或 本地音视频> [-o 输出目录] [--model base] [--embed]`：
 - 传入网络链接（B站/抖音短链/YouTube）：`yt-dlp` 极速无损抓取，FFmpeg 转换 16kHz 高速音频缓存；
 - 传入本地录制视频：调用本地 OpenAI Whisper 毫秒级打轴转写，输出 `.srt` 字幕、`.txt` 全文文稿与黄金 Hook 提炼；
-- 支持 `--embed`：调用 FFmpeg 直接将 `.srt` 封装入成片软字幕轨。
+- 支持 `--embed`：调用 FFmpeg 直接将 `.srt` 封装入成片软字幕轨；
+- **对标风格蒸馏（`style_spec.md`）**：需要复刻某个对标博主风格时，在拿到视频与字幕后抽 5–8 张关键帧，输出单篇 `style_spec.md`（切镜节奏、贴片类型、花字坐标/大小、动画与转场规律），作为后续剪辑与预览的唯一视觉基准。
 
 ### 2. ⚡️ 动效混剪与真人小窗引擎 (adu_motion.py)
 - **核心模式**：真人全屏开场撕营销 ➡️ 动态缩入右下角圆角小窗 ➡️ 切回真人全屏特写点破潜规则 ➡️ 展示流程卡 ➡️ 指引资料包。
@@ -100,7 +101,7 @@ description: >-
 - 跨账号复用：支持通过 `~/.config/ecreator-studio/feishu.json`（兼容 `~/.config/creator-studio/feishu.json`）或环境变量 `FEISHU_BASE_URL` / `FEISHU_SUBTABLE_URL` 覆盖为个人飞书表。
 
 ### 9. 🚀 发前盲测、多平台校验与草稿分发
-1. **口播精剪（外置可选技能）**：原始口播素材可先经 `cangshu-koubo-wudongxiao` / `cangshu-koubo-motion-edit` 产出成片；
+1. **口播精剪与 15 秒预览门禁（外置可选技能）**：原始口播素材先按固定目录放齐（原片、纯净版口播、`.srt` 字幕、`style_spec.md`），可经 `cangshu-koubo-wudongxiao` / `cangshu-koubo-motion-edit`（或 `openfilm` 网页版时间线 `film.html`）剪辑；**正式渲染全片前，强制先输出前 `15s` 预览片段**，确认花字位置、切镜节奏与风格一致后再渲全片，避免返工浪费时间与额度；
 2. **发前 2 分钟冷血盲测门禁（Pre-Release Gate）**：在进入分发之前，从成片抽取前 `15s` 字幕与 `0s / 3s / 15s / 45s` 关键帧，由 Agent 以“完全没看过脚本的新观众”视角对照 `script.md` 顶部预先锁定的盲测验收单复核——若前 5 秒仍出现“哈喽大家好”、露出杂乱书签栏/导播提词网页、或未在前半段亮出约定 Before/After 实机画面，优先拦截并重录 10 秒开头，不带病硬发；
 3. **多平台打包校验与安全分发**：盲测通过且封面就位后，运行 `python3 scripts/distribute.py <工程目录> --platforms xiaohongshu,douyin,wechat_channels,youtube,bilibili,x --check-only` 校验文案、视频与多比例封面；前置安装 `video-publisher` 与 `ego-browser` 并完成账号 onboarding 后，加 `--run --confirm-original-rights --sync-feishu` 即可统一推进到最终发布按钮前并自动把核对明细回写飞书。
 3. **🎨 封面复用实验清单（下期视频 2 选 1 固化）**：已确立首版 `E-Lab` 视觉基线（浅奶油/雾蓝网格底 + 顶部独立品牌锁标 + `4+4` 主标题/高对比实心胶囊 + 右侧 8° 轻透视裁切证据窗 + 代码确定性合成 `ethan-cutout.png` 三画幅）。为消除此前 `agent-native` 三轮生图（Base/Refined/Brand Boost 9 次调用）的 Token 与配额消耗，**下期新视频优先做一次二选一实测并定型默认方案**：

@@ -12,6 +12,39 @@
   <img src="https://img.shields.io/badge/Skill-Antigravity%20Ready-6366f1" alt="Skill Ready">
 </p>
 
+## 🗺 整体架构与全流程 (End-to-End Architecture)
+
+```mermaid
+flowchart TB
+    subgraph S1["01 · 选题与对标蒸馏 (周中)"]
+        A1["scout_topics.py<br/>扫描 GitHub / HN / HF · >=85分立项"] --> A2["transcribe.py<br/>yt-dlp + Whisper 打轴出 .srt"]
+        A2 --> A3["风格蒸馏 style_spec.md<br/>抽 5-8 帧拆节奏 / 贴片 / 花字位置"]
+    end
+
+    subgraph S2["02 · 磨本与备料 (周中)"]
+        B1["Writer x Viewer 双角磨本<br/>generate_script.py 出 script.md"] --> B2["锁定发前 2 分钟盲测单<br/>+ 固定目录备齐原片 / 纯净音 / .srt"]
+    end
+
+    subgraph S3["03 · 剪辑引擎与 15s 预览门禁 (周末)"]
+        C1["cut_silence.py / cangshu 基座<br/>切气口 / 剪口误"] --> C2{"剪辑引擎三选一"}
+        C2 --> C3["adu_motion.py<br/>HTML5 Canvas + studio.html"]
+        C2 --> C4["cangshu-koubo-motion-edit<br/>Remotion 3:4 动效"]
+        C2 --> C5["openfilm<br/>网页版 film.html 时间线"]
+        C3 & C4 & C5 --> C6["强制门禁: 先渲前 15s 预览<br/>确认花字与节奏一致再出全片"]
+    end
+
+    subgraph S4["04 · 总装 / 盲测 / 分发 / 复盘"]
+        D1["pipeline.py + chapter_bar.py<br/>-14 LUFS + 章节进度条 + 封面"] --> D2["发前 2 分钟冷血盲测<br/>核对 0s/3s/15s/45s 帧"]
+        D2 --> D3["distribute.py + video-publisher<br/>6 平台草稿预填 + feishu_sync.py"]
+        D3 --> D4["review.py<br/>赞播比 / 赞藏比 / P0 体检"]
+    end
+
+    A3 --> B1
+    B2 --> C1
+    C6 --> D1
+    D4 -.->|"结论反哺下一期"| A1
+```
+
 ---
 
 ## 💡 为什么做这个项目？
@@ -43,7 +76,7 @@ flowchart LR
 | 脚本文件 | 核心职责 | 耗时与机制 |
 | :--- | :--- | :--- |
 | [`scripts/scout_topics.py`](./scripts/scout_topics.py) | **选题雷达与 85 分 Rubric 评审引擎**：基于 `cheat-on-content` 体系升级 7 维度打分（ER/HP/QL/NA/AB/SR/SAT），扫描 GitHub/HN/HF 实时情报，对齐 `candidate-schema` 协议维护 `candidates.md` 候选池，支持 `--recommend` 智能推荐与 `>=85分` S 级立项 | ~3 秒 |
-| [`scripts/transcribe.py`](./scripts/transcribe.py) | **极客音视频抓取与 Whisper 打轴引擎**：整合 `yt-dlp` + `OpenAI Whisper` + `FFmpeg`，秒级扒取 B站/抖音/油管对标视频转写提炼，或为本地口播视频自动生成毫秒级 `.srt` 字幕 | ~5 秒 |
+| [`scripts/transcribe.py`](./scripts/transcribe.py) | **极客音视频抓取与 Whisper 打轴引擎**：整合 `yt-dlp` + `OpenAI Whisper` + `FFmpeg`，秒级扒取 B站/抖音/油管对标视频转写提炼，生成毫秒级 `.srt` 字幕，并配合抽帧蒸馏出 `style_spec.md` 风格说明书 | ~5 秒 |
 | [`scripts/generate_script.py`](./scripts/generate_script.py) | **10分钟爆款脚本生成引擎**：支持三大赛道（硬核测评 / 省时间 / 加速老赛道），自动生成黄金3秒狠话、短句重音标点、画中画运镜指令及小红书/B站/抖音/YouTube/X 分发包模板 | ~5 秒 |
 | [`scripts/render_cards.py`](./scripts/render_cards.py) | **高清对比卡片渲染引擎**：基于 Pillow 渲染 1080x1920 竖版金句卡与对比勾叉表，支持直接导出 FFmpeg MP4 片段 | ~5 秒 |
 | [`scripts/cut_silence.py`](./scripts/cut_silence.py) | **智能切除口播气口**：基于 FFmpeg `silencedetect` 自动扫描并切除停顿气口，提升前 5 秒留存 | ~10 秒 |
