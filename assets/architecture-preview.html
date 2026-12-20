@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECreator Studio · 新手使用指南图本地预览</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 22px 44px;
+      background: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #0f172a;
+    }
+    .wrap { max-width: 1320px; margin: 0 auto; }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding: 14px 18px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+    }
+    .bar h1 { margin: 0; font-size: 16px; font-weight: 700; }
+    .bar p { margin: 2px 0 0; font-size: 12px; color: #64748b; }
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #4338ca;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .frame {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.08);
+      overflow-x: auto;
+    }
+    .frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      min-width: 960px;
+    }
+    .notes {
+      margin-top: 14px;
+      padding: 14px 18px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="bar">
+      <div>
+        <h1>ECreator Studio · 零基础新手视角新版图</h1>
+        <p>与仓库主页 <code>README.md</code> 主图保持同步（源文件：<code>assets/architecture.svg</code>）</p>
+      </div>
+      <span class="pill">已同步 GitHub 主页</span>
+    </div>
+
+    <div class="frame">
+      <img src="./architecture.svg" alt="ECreator Studio 零基础新手使用指南图" />
+    </div>
+
+    <div class="notes">
+      <strong>这版专门按「完全没做过自媒体」的新手重做了：</strong><br>
+      1. <strong>新增「开工前 · 准备清单」黄底专区</strong>：把要丢进同一个工程文件夹的 4 样东西（① 3–5 条对标视频夹、② 口播原片、③ 纯净版口播、④ 素材夹 + 带时间戳 <code>.srt</code> 字幕）一次讲清，并标明哪些可由 AI 自动代生成；<br>
+      2. 第 1 步明确写「二选一开始」（找热门题 / 丢链接或上传视频拆出 <code>style_spec.md</code>），第 3 步把关点升级为「<strong>先看 15 秒动态预览</strong>（带声音 + 字幕 + 动效）」，满意再渲全片，省时间更省额度；<br>
+      3. 底部直接回答新手最常问的 2 个问题：「怎么开始？（弹出菜单点就行）」「记录放哪？（自动进飞书表）」。
+    </div>
+  </div>
+</body>
+</html>

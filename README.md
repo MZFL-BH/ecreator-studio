@@ -12,38 +12,13 @@
   <img src="https://img.shields.io/badge/Skill-Antigravity%20Ready-6366f1" alt="Skill Ready">
 </p>
 
-## 🗺 整体架构与全流程 (End-to-End Architecture)
+## 🗺 新手使用指南与全流程 (How It Works)
 
-```mermaid
-flowchart TB
-    subgraph S1["01 · 选题与对标蒸馏 (周中)"]
-        A1["scout_topics.py<br/>扫描 GitHub / HN / HF · >=85分立项"] --> A2["transcribe.py<br/>yt-dlp + Whisper 打轴出 .srt"]
-        A2 --> A3["风格蒸馏 style_spec.md<br/>抽 5-8 帧拆节奏 / 贴片 / 花字位置"]
-    end
+<p align="center">
+  <img src="./assets/architecture.svg" alt="ECreator Studio 零基础新手使用指南图" width="100%" />
+</p>
 
-    subgraph S2["02 · 磨本与备料 (周中)"]
-        B1["Writer x Viewer 双角磨本<br/>generate_script.py 出 script.md"] --> B2["锁定发前 2 分钟盲测单<br/>+ 固定目录备齐原片 / 纯净音 / .srt"]
-    end
-
-    subgraph S3["03 · 剪辑引擎与 15s 预览门禁 (周末)"]
-        C1["cut_silence.py / cangshu 基座<br/>切气口 / 剪口误"] --> C2{"剪辑引擎三选一"}
-        C2 --> C3["adu_motion.py<br/>HTML5 Canvas + studio.html"]
-        C2 --> C4["cangshu-koubo-motion-edit<br/>Remotion 3:4 动效"]
-        C2 --> C5["openfilm<br/>网页版 film.html 时间线"]
-        C3 & C4 & C5 --> C6["强制门禁: 先渲前 15s 预览<br/>确认花字与节奏一致再出全片"]
-    end
-
-    subgraph S4["04 · 总装 / 盲测 / 分发 / 复盘"]
-        D1["pipeline.py + chapter_bar.py<br/>-14 LUFS + 章节进度条 + 封面"] --> D2["发前 2 分钟冷血盲测<br/>核对 0s/3s/15s/45s 帧"]
-        D2 --> D3["distribute.py + video-publisher<br/>6 平台草稿预填 + feishu_sync.py"]
-        D3 --> D4["review.py<br/>赞播比 / 赞藏比 / P0 体检"]
-    end
-
-    A3 --> B1
-    B2 --> C1
-    C6 --> D1
-    D4 -.->|"结论反哺下一期"| A1
-```
+> 也可以下载仓库后直接双击打开 [`assets/architecture-preview.html`](./assets/architecture-preview.html) 浏览大图；开工前把 **① 3–5 条对标视频（可选）、② 口播原片、③ 纯净版口播、④ 素材夹 + `.srt` 字幕** 丢进同一个工程文件夹，再让 AI 先出 **15 秒动态预览** 确认效果。
 
 ---
 

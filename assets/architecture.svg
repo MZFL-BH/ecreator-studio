@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 886" width="1280" height="886" role="img" aria-label="ECreator Studio 零基础新手使用指南图">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .t-title { font-size: 21px; font-weight: 800; fill: #0f172a; letter-spacing: -0.02em; }
+      .t-sub { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .t-legend { font-size: 11px; font-weight: 600; fill: #334155; }
+      .t-ben-num { font-size: 11px; font-weight: 800; fill: #4f46e5; }
+      .t-ben-title { font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .t-ben-desc { font-size: 11.5px; font-weight: 400; fill: #64748b; }
+      .t-col-step { font-size: 11px; font-weight: 700; fill: #4f46e5; }
+      .t-col-title { font-size: 15px; font-weight: 800; fill: #0f172a; }
+      .t-time { font-size: 11px; font-weight: 600; fill: #475569; }
+      .t-tag-you { font-size: 10.5px; font-weight: 700; fill: #334155; }
+      .t-tag-ai { font-size: 10.5px; font-weight: 700; fill: #4338ca; }
+      .t-tag-out { font-size: 10.5px; font-weight: 700; fill: #0f766e; }
+      .t-tag-gate { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .t-body { font-size: 11.5px; font-weight: 450; fill: #1e293b; }
+      .t-body-sub { font-size: 11px; font-weight: 400; fill: #64748b; }
+      .t-gate-title { font-size: 12px; font-weight: 700; fill: #9a3412; }
+      .t-gate-body { font-size: 11px; font-weight: 500; fill: #c2410c; }
+      .t-foot-code { font-size: 10px; font-weight: 500; fill: #94a3b8; }
+      .t-tip-title { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .t-tip-body { font-size: 11.5px; font-weight: 400; fill: #475569; }
+      .t-loop { font-size: 11.5px; font-weight: 600; fill: #0f766e; }
+    </style>
+
+    <pattern id="dotGrid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.045"/>
+    </filter>
+    <filter id="gateShadow" x="-4%" y="-4%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#c2410c" flood-opacity="0.09"/>
+    </filter>
+
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1,1.8 L8.2,5 L1,8.2" fill="none" stroke="#4f46e5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1,1.8 L8.2,5 L1,8.2" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 外层画布背景 -->
+  <rect x="0" y="0" width="1280" height="886" rx="16" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1280" height="886" rx="16" fill="url(#dotGrid)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="884.5" rx="15.5" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ================= 顶部一句话承诺 ================= -->
+  <g transform="translate(36, 24)">
+    <rect x="0" y="3" width="40" height="40" rx="11" fill="#4f46e5"/>
+    <text x="20" y="30" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#ffffff">E</text>
+
+    <text x="52" y="19" class="sans t-title">ECreator Studio · 零基础做视频，跟着 4 步走就够了</text>
+    <text x="52" y="40" class="sans t-sub">不会写稿、不会剪辑、不懂运营也没关系 — 你只负责说想法和点头确认，剩下的 AI 帮你跑</text>
+
+    <!-- 角色图例 -->
+    <g transform="translate(888, 12)">
+      <rect x="0" y="0" width="320" height="30" rx="15" fill="#ffffff" stroke="#e2e8f0"/>
+      <circle cx="18" cy="15" r="4.5" fill="#4f46e5"/>
+      <text x="28" y="19" class="sans t-legend">AI 帮你干</text>
+
+      <circle cx="104" cy="15" r="4.5" fill="#ea580c"/>
+      <text x="114" y="19" class="sans t-legend">你点头把关</text>
+
+      <circle cx="204" cy="15" r="4.5" fill="#0f766e"/>
+      <text x="214" y="19" class="sans t-legend">你拿到的成品</text>
+    </g>
+  </g>
+
+  <!-- ================= 没基础用它能做什么（3 大价值条） ================= -->
+  <g transform="translate(36, 86)">
+    <rect x="0" y="0" width="388" height="62" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#cardShadow)"/>
+    <rect x="14" y="14" width="26" height="26" rx="8" fill="#eef2ff"/>
+    <text x="27" y="32" text-anchor="middle" class="sans t-ben-num">1</text>
+    <text x="52" y="27" class="sans t-ben-title">不知道拍什么 → 帮你找题打分</text>
+    <text x="52" y="46" class="sans t-ben-desc">不用瞎猜热点，直接挑值得拍的高分选题</text>
+
+    <rect x="410" y="0" width="388" height="62" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.3" filter="url(#cardShadow)"/>
+    <rect x="424" y="14" width="26" height="26" rx="8" fill="#4f46e5"/>
+    <text x="437" y="32" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#ffffff">2</text>
+    <text x="462" y="27" class="sans t-ben-title">想拍同款风格 → 传视频就能复刻</text>
+    <text x="462" y="46" class="sans t-ben-desc">丢对标链接或上传视频，拆出节奏/花字/贴片直接套</text>
+
+    <rect x="820" y="0" width="388" height="62" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#cardShadow)"/>
+    <rect x="834" y="14" width="26" height="26" rx="8" fill="#eef2ff"/>
+    <text x="847" y="32" text-anchor="middle" class="sans t-ben-num">3</text>
+    <text x="872" y="27" class="sans t-ben-title">不会剪不会发 → 出片+填好草稿</text>
+    <text x="872" y="46" class="sans t-ben-desc">去停顿加字幕，6 平台填好等你点发布并复盘</text>
+  </g>
+
+  <!-- ================= 开工前要准备的 4 样材料（放进同一个工程文件夹） ================= -->
+  <g transform="translate(36, 168)">
+    <rect x="0" y="0" width="1208" height="106" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.3" filter="url(#cardShadow)"/>
+    <rect x="16" y="13" width="142" height="22" rx="11" fill="#f59e0b"/>
+    <text x="87" y="28" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#ffffff">开工前 · 准备清单</text>
+    <text x="170" y="28" class="sans" font-size="12" font-weight="700" fill="#92400e">把下面 4 样丢进同一个工程文件夹，再交给 AI（没有的项可让 AI 帮你生成）：</text>
+
+    <!-- 材料 1 -->
+    <g transform="translate(16, 44)">
+      <rect x="0" y="0" width="286" height="50" rx="9" fill="#ffffff" stroke="#fde68a"/>
+      <text x="12" y="21" class="sans" font-size="12" font-weight="700" fill="#0f172a">① 对标视频夹 <tspan font-size="10.5" font-weight="600" fill="#b45309">（仿风格才要）</tspan></text>
+      <text x="12" y="39" class="sans t-body-sub">放 3–5 条代表视频 → 拆出 style_spec.md</text>
+    </g>
+
+    <!-- 材料 2 -->
+    <g transform="translate(314, 44)">
+      <rect x="0" y="0" width="286" height="50" rx="9" fill="#ffffff" stroke="#fde68a"/>
+      <text x="12" y="21" class="sans" font-size="12" font-weight="700" fill="#0f172a">② 口播原片 <tspan font-size="10.5" font-weight="600" fill="#475569">（必填）</tspan></text>
+      <text x="12" y="39" class="sans t-body-sub">出镜或小窗用；说错停 1 秒重念即可</text>
+    </g>
+
+    <!-- 材料 3 -->
+    <g transform="translate(612, 44)">
+      <rect x="0" y="0" width="286" height="50" rx="9" fill="#ffffff" stroke="#fde68a"/>
+      <text x="12" y="21" class="sans" font-size="12" font-weight="700" fill="#0f172a">③ 纯净版口播 <tspan font-size="10.5" font-weight="600" fill="#0f766e">（可 AI 代剪）</tspan></text>
+      <text x="12" y="39" class="sans t-body-sub">无口误停顿、无花字/BGM，铺主轨用</text>
+    </g>
+
+    <!-- 材料 4 -->
+    <g transform="translate(910, 44)">
+      <rect x="0" y="0" width="282" height="50" rx="9" fill="#ffffff" stroke="#fde68a"/>
+      <text x="12" y="21" class="sans" font-size="12" font-weight="700" fill="#0f172a">④ 素材夹 + SRT 字幕 <tspan font-size="10.5" font-weight="600" fill="#0f766e">（可自动生成）</tspan></text>
+      <text x="12" y="39" class="sans t-body-sub">录屏/截图贴片 + 带时间戳 .srt 字幕</text>
+    </g>
+  </g>
+
+  <!-- ================= 小节提示条 ================= -->
+  <text x="36" y="302" class="sans" font-size="12" font-weight="700" fill="#334155">准备好后，照着下面 4 步就能做完一期视频（平时周末半天搞定）：</text>
+
+  <!-- ================= 4 步新手主流程（整体下移 126px） ================= -->
+  <g transform="translate(0, 126)">
+
+  <!-- 第 1 步：选个好题 (x=36..310, w=274) -->
+  <g id="step-1">
+    <rect x="36" y="190" width="274" height="402" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#cardShadow)"/>
+    <path d="M50,190 H296 A14,14 0 0 1 310,204 V204 H36 V204 A14,14 0 0 1 50,190 Z" fill="#4f46e5" opacity="0.1"/>
+    <text x="52" y="216" class="sans t-col-step">STEP 1</text>
+    <text x="52" y="238" class="sans t-col-title">选个好题</text>
+    <rect x="218" y="218" width="76" height="22" rx="11" fill="#f1f5f9"/>
+    <text x="256" y="233" text-anchor="middle" class="sans t-time">周中 · 10m</text>
+    <line x1="52" y1="252" x2="294" y2="252" stroke="#f1f5f9"/>
+
+    <!-- 你做什么 -->
+    <g transform="translate(52, 268)">
+      <rect x="0" y="0" width="94" height="19" rx="5" fill="#f1f5f9"/>
+      <text x="47" y="13.5" text-anchor="middle" class="sans t-tag-you">二选一开始</text>
+      <text x="0" y="38" class="sans t-body">A. 说“帮我找选题”，挑热门题</text>
+      <text x="0" y="56" class="sans t-body">B. 丢参考链接或上传想模仿的视频</text>
+    </g>
+
+    <!-- AI 帮你干 -->
+    <g transform="translate(52, 344)">
+      <rect x="0" y="0" width="242" height="114" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+      <rect x="12" y="12" width="66" height="19" rx="5" fill="#ffffff"/>
+      <text x="45" y="25.5" text-anchor="middle" class="sans t-tag-ai">AI 帮你干</text>
+      <text x="12" y="51" class="sans t-body">• 找题：扫热榜打分，85+ 才推荐</text>
+      <text x="12" y="71" class="sans t-body">• 仿风格：自动扒字幕 + 抽 5–8 帧</text>
+      <text x="12" y="91" class="sans t-body">• 拆出切镜节奏、贴片、花字位置</text>
+    </g>
+
+    <!-- 你拿到什么 -->
+    <g transform="translate(52, 476)">
+      <rect x="0" y="0" width="242" height="72" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+      <rect x="12" y="11" width="76" height="19" rx="5" fill="#ffffff"/>
+      <text x="50" y="24.5" text-anchor="middle" class="sans t-tag-out">你拿到的成品</text>
+      <text x="12" y="49" class="sans t-body">高分选题 + 同款风格说明书</text>
+      <text x="12" y="64" class="sans t-body-sub">style_spec.md（第 3 步直接套用）</text>
+    </g>
+
+    <!-- 底部弱化技术映射 -->
+    <text x="173" y="576" text-anchor="middle" class="mono t-foot-code">对应脚本：scout_topics · transcribe</text>
+  </g>
+
+  <!-- 第 2 步：把话写顺 (x=344..618, w=274) -->
+  <g id="step-2">
+    <rect x="344" y="190" width="274" height="402" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#cardShadow)"/>
+    <path d="M358,190 H604 A14,14 0 0 1 618,204 V204 H344 V204 A14,14 0 0 1 358,190 Z" fill="#4f46e5" opacity="0.1"/>
+    <text x="360" y="216" class="sans t-col-step">STEP 2</text>
+    <text x="360" y="238" class="sans t-col-title">把话写顺</text>
+    <rect x="526" y="218" width="76" height="22" rx="11" fill="#f1f5f9"/>
+    <text x="564" y="233" text-anchor="middle" class="sans t-time">周中 · 20m</text>
+    <line x1="360" y1="252" x2="602" y2="252" stroke="#f1f5f9"/>
+
+    <!-- 你做什么 -->
+    <g transform="translate(360, 268)">
+      <rect x="0" y="0" width="60" height="19" rx="5" fill="#f1f5f9"/>
+      <text x="30" y="13.5" text-anchor="middle" class="sans t-tag-you">你做什么</text>
+      <text x="0" y="38" class="sans t-body">像聊天一样说出你的真实体验，</text>
+      <text x="0" y="56" class="sans t-body">哪句听着假就让 AI 帮你改</text>
+    </g>
+
+    <!-- AI 帮你干 -->
+    <g transform="translate(360, 344)">
+      <rect x="0" y="0" width="242" height="114" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+      <rect x="12" y="12" width="66" height="19" rx="5" fill="#ffffff"/>
+      <text x="45" y="25.5" text-anchor="middle" class="sans t-tag-ai">AI 帮你干</text>
+      <text x="12" y="51" class="sans t-body">• 砍掉前 5 秒“哈喽大家好”废话</text>
+      <text x="12" y="71" class="sans t-body">• 写成 1.5–2.5 分钟紧凑口播稿</text>
+      <text x="12" y="91" class="sans t-body">• 顺便生成要拍的画面和对比卡片</text>
+    </g>
+
+    <!-- 你拿到什么 -->
+    <g transform="translate(360, 476)">
+      <rect x="0" y="0" width="242" height="72" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+      <rect x="12" y="11" width="76" height="19" rx="5" fill="#ffffff"/>
+      <text x="50" y="24.5" text-anchor="middle" class="sans t-tag-out">你拿到的成品</text>
+      <text x="12" y="49" class="sans t-body">照着念就行的口播稿 + 拍摄清单</text>
+      <text x="12" y="64" class="sans t-body-sub">顺手帮你准备好了标题和发布文案</text>
+    </g>
+
+    <text x="481" y="576" text-anchor="middle" class="mono t-foot-code">对应脚本：generate_script · render_cards</text>
+  </g>
+
+  <!-- 第 3 步：录完变视频 (x=652..930, w=278) -->
+  <g id="step-3">
+    <rect x="652" y="190" width="278" height="402" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#cardShadow)"/>
+    <path d="M666,190 H916 A14,14 0 0 1 930,204 V204 H652 V204 A14,14 0 0 1 666,190 Z" fill="#4f46e5" opacity="0.14"/>
+    <text x="668" y="216" class="sans t-col-step">STEP 3</text>
+    <text x="668" y="238" class="sans t-col-title">录完变视频</text>
+    <rect x="838" y="218" width="76" height="22" rx="11" fill="#eef2ff"/>
+    <text x="876" y="233" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#4338ca">周末 · 2h</text>
+    <line x1="668" y1="252" x2="914" y2="252" stroke="#f1f5f9"/>
+
+    <!-- 你做什么 -->
+    <g transform="translate(668, 268)">
+      <rect x="0" y="0" width="60" height="19" rx="5" fill="#f1f5f9"/>
+      <text x="30" y="13.5" text-anchor="middle" class="sans t-tag-you">你做什么</text>
+      <text x="0" y="38" class="sans t-body">对着稿子录一遍丢进文件夹，</text>
+      <text x="0" y="56" class="sans t-body">说错不用重开，停一秒重念就行</text>
+    </g>
+
+    <!-- AI 帮你干 -->
+    <g transform="translate(668, 344)">
+      <rect x="0" y="0" width="246" height="106" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+      <rect x="12" y="11" width="66" height="19" rx="5" fill="#ffffff"/>
+      <text x="45" y="24.5" text-anchor="middle" class="sans t-tag-ai">AI 帮你干</text>
+      <text x="12" y="48" class="sans t-body">• 自动剪掉停顿、口误和长气口</text>
+      <text x="12" y="68" class="sans t-body">• 按第 1 步同款风格套花字/贴片</text>
+      <text x="12" y="88" class="sans t-body">• 3 套剪辑模板可选，自动配字幕</text>
+    </g>
+
+    <!-- 你点头把关 1 -->
+    <g transform="translate(668, 466)" filter="url(#gateShadow)">
+      <rect x="0" y="0" width="246" height="82" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+      <rect x="12" y="11" width="76" height="19" rx="9.5" fill="#ea580c"/>
+      <text x="50" y="24.5" text-anchor="middle" class="sans t-tag-gate">你点头把关</text>
+      <text x="96" y="25" class="sans t-gate-title">先看 15 秒动态预览</text>
+      <text x="12" y="49" class="sans t-gate-body">带声音+字幕+动效看节奏像不像，</text>
+      <text x="12" y="67" class="sans t-gate-body">满意再渲全片，省时间更省额度</text>
+    </g>
+
+    <text x="791" y="576" text-anchor="middle" class="mono t-foot-code">对应脚本：cut_silence · 3 套剪辑引擎</text>
+  </g>
+
+  <!-- 第 4 步：发出去并改进 (x=964..1244, w=280) -->
+  <g id="step-4">
+    <rect x="964" y="190" width="280" height="402" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#cardShadow)"/>
+    <path d="M978,190 H1230 A14,14 0 0 1 1244,204 V204 H964 V204 A14,14 0 0 1 978,190 Z" fill="#0f766e" opacity="0.1"/>
+    <text x="980" y="216" class="sans t-col-step">STEP 4</text>
+    <text x="980" y="238" class="sans t-col-title">发出去并改进</text>
+    <rect x="1146" y="218" width="82" height="22" rx="11" fill="#eef2ff"/>
+    <text x="1187" y="233" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#4338ca">发前/发后</text>
+    <line x1="980" y1="252" x2="1228" y2="252" stroke="#f1f5f9"/>
+
+    <!-- 你点头把关 2 -->
+    <g transform="translate(980, 268)" filter="url(#gateShadow)">
+      <rect x="0" y="0" width="248" height="80" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+      <rect x="12" y="11" width="76" height="19" rx="9.5" fill="#ea580c"/>
+      <text x="50" y="24.5" text-anchor="middle" class="sans t-tag-gate">你点头把关</text>
+      <text x="96" y="25" class="sans t-gate-title">发前 2 分钟自查</text>
+      <text x="12" y="48" class="sans t-gate-body">抽查 4 张画面：开头干不干脆、</text>
+      <text x="12" y="65" class="sans t-gate-body">有没有露杂乱桌面或提词网页</text>
+    </g>
+
+    <!-- AI 帮你干 -->
+    <g transform="translate(980, 362)">
+      <rect x="0" y="0" width="248" height="90" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+      <rect x="12" y="11" width="66" height="19" rx="5" fill="#ffffff"/>
+      <text x="45" y="24.5" text-anchor="middle" class="sans t-tag-ai">AI 帮你干</text>
+      <text x="12" y="48" class="sans t-body">• 帮你填好 6 个平台的草稿和封面</text>
+      <text x="12" y="68" class="sans t-body">• 停在“发布”按钮前等你亲自点</text>
+    </g>
+
+    <!-- 你拿到什么 -->
+    <g transform="translate(980, 466)">
+      <rect x="0" y="0" width="248" height="82" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+      <rect x="12" y="11" width="76" height="19" rx="5" fill="#ffffff"/>
+      <text x="50" y="24.5" text-anchor="middle" class="sans t-tag-out">你拿到的成品</text>
+      <text x="12" y="49" class="sans t-body">小红书 / 抖音 / 视频号 / B站 /</text>
+      <text x="12" y="67" class="sans t-body">YouTube / X 草稿 + 发后体检单</text>
+    </g>
+
+    <text x="1104" y="576" text-anchor="middle" class="mono t-foot-code">对应脚本：pipeline · distribute · review</text>
+  </g>
+
+  <!-- 阶段间主箭头 -->
+  <path d="M310,396 L340,396" fill="none" stroke="#4f46e5" stroke-width="2.4" marker-end="url(#arrowIndigo)"/>
+  <path d="M618,396 L648,396" fill="none" stroke="#4f46e5" stroke-width="2.4" marker-end="url(#arrowIndigo)"/>
+  <path d="M930,396 L960,396" fill="none" stroke="#4f46e5" stroke-width="2.4" marker-end="url(#arrowIndigo)"/>
+
+  <!-- ================= 新手最常问的 2 件事 ================= -->
+  <g transform="translate(36, 614)">
+    <!-- 左：怎么启动 -->
+    <rect x="0" y="0" width="664" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#cardShadow)"/>
+    <rect x="16" y="16" width="84" height="26" rx="13" fill="#4f46e5"/>
+    <text x="58" y="33" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#ffffff">怎么开始？</text>
+    <text x="114" y="26" class="sans t-tip-title">不用背任何命令！直接呼唤 ECreator Studio</text>
+    <text x="114" y="44" class="sans t-tip-body">它会自动弹出中文单选菜单，想找选题、写稿、剪视频还是复盘，点一下就能开跑</text>
+
+    <!-- 右：数据存哪 -->
+    <rect x="684" y="0" width="524" height="58" rx="12" fill="#f0fdfa" stroke="#99f6e4" filter="url(#cardShadow)"/>
+    <rect x="700" y="16" width="84" height="26" rx="13" fill="#0f766e"/>
+    <text x="742" y="33" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#ffffff">记录放哪？</text>
+    <text x="798" y="26" class="sans t-tip-title">自动同步飞书多维表格</text>
+    <text x="798" y="44" class="sans t-tip-body">不用自己建数据库，每期选题、草稿状态和播放数据全在一张表里</text>
+  </g>
+
+  <!-- ================= 越做越顺的闭环反哺 ================= -->
+  <path d="M1104,672 L1104,704 Q1104,716 1092,716 L185,716 Q173,716 173,704 L173,676"
+        fill="none" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <g transform="translate(420, 703)">
+    <rect x="0" y="0" width="440" height="26" rx="13" fill="#f8fafc" stroke="#99f6e4" stroke-width="1.2"/>
+    <text x="220" y="17" text-anchor="middle" class="sans t-loop">↺  发完 3 天把数据丢给 AI → 告诉你哪儿留住人 → 下一期直接照着改</text>
+  </g>
+
+  </g>
+  <text x="1244" y="872" text-anchor="end" class="mono" font-size="10" fill="#94a3b8">github.com/MZFL-BH/ecreator-studio</text>
+</svg>
